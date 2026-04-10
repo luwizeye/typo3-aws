@@ -1,0 +1,12 @@
+/vendor/
+/var/
+/public/typo3temp/
+/public/fileadmin/_processed_/
+/.env
+.DS_Store
+.idea/
+.vscode/
+
+
+
+
